@@ -1,8 +1,8 @@
 # # # # Welcome to the Namaa wiki!
 
+![](https://raw.githubusercontent.com/nahla-hussam/Namaa/master/images/%D9%86%D8%B5%D9%8A.png)
 
-
-**1- عنوان الحقل**: يمكنك اضافة عنوان للحقل
+**1- عنوان الحقل:** يمكنك اضافة عنوان للحقل
 <label> ويكتب ب 
 
 **2-  name ...اﻻسم الكودي** : يمكن اضافة اسم او كود يتم استخدامه في كود البرمجة 
