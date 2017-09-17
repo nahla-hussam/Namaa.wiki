@@ -45,9 +45,9 @@ icon infoاختيار ظهور
 **1- مرتبط بحقل :** <br/>
 يعرض البيانات من حقل آخر في نموذج آخر
 
-![](https://raw.githubusercontent.com/nahla-hussam/Namaa/master/images/%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5%20%D9%85%D8%AA%D8%B9%D8%AF%D8%AF.png)
-<br/>
-تظهر هذه اﻻختيارات ...يتم اختيار النموذج الذي به الحقل ثم اختيار الحقل<br/><br/>
+> ![](https://raw.githubusercontent.com/nahla-hussam/Namaa/master/images/%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5%20%D9%85%D8%AA%D8%B9%D8%AF%D8%AF.png)
+> <br/>
+> تظهر هذه اﻻختيارات ...يتم اختيار النموذج الذي به الحقل ثم اختيار الحقل<br/><br/>
 
 **2- عدد اﻻعمدة:**<br/>
 طريقة عرض الحقل في النموذج بنسبة 33% أو 66% أو %100.
@@ -88,7 +88,7 @@ icon infoاختيار ظهور
 <br/>
 **12-خصائص اﻻجراء:** 
 
-![](https://github.com/nahla-hussam/Namaa/blob/master/images/%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5%20%D8%A7%D8%AC%D8%B1%D8%A7%D8%A1%20%D9%85%D8%AA%D8%B9%D8%AF%D8%AF.png)
+![](https://github.com/nahla-hussam/Namaa/blob/master/images/%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5.png)
 
 
 **12.1- الحقول المراد حفظها :** حقول يتم حفظها بعد تنفيذ اﻻجراء.
