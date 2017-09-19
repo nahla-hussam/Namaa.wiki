@@ -84,7 +84,7 @@ icon infoاختيار ظهور
 **11-شروط الظهور:** <br/>
  يتم اظهار الحقل بناءا على قيمة حقل اخر
 
-![](https://raw.githubusercontent.com/nahla-hussam/Namaa/master/images/%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5%20%D9%85%D8%AA%D8%B9%D8%AF%D8%AF1.png)
+![](https://github.com/nahla-hussam/Namaa/blob/master/images/%D8%B4%D8%B1%D9%88%D8%B7.png)
 <br/>
 **12-خصائص اﻻجراء:** 
 
