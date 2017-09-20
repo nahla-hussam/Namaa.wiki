@@ -5,3 +5,8 @@
 
 
 # Expected Style
+
+![](https://github.com/nahla-hussam/Namaa/blob/master/images/new-style/upload.png)
+
+
+![](https://github.com/nahla-hussam/Namaa/blob/master/images/new-style/multi-upload.png)
